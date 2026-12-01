@@ -1,0 +1,9 @@
+file,rows_before,rows_after,columns_before,columns_after,rows_removed,columns_removed,missing_values_after,infinite_values_after,duplicate_rows_after,output_file
+Benign-Monday-no-metadata.parquet,458831,458831,78,64,0,14,0,0,0,data/cleaned/Benign-Monday-no-metadata-cleaned.parquet
+Botnet-Friday-no-metadata.parquet,176038,176038,78,64,0,14,0,0,0,data/cleaned/Botnet-Friday-no-metadata-cleaned.parquet
+Bruteforce-Tuesday-no-metadata.parquet,389714,389714,78,64,0,14,0,0,0,data/cleaned/Bruteforce-Tuesday-no-metadata-cleaned.parquet
+DDoS-Friday-no-metadata.parquet,221264,221264,78,64,0,14,0,0,0,data/cleaned/DDoS-Friday-no-metadata-cleaned.parquet
+DoS-Wednesday-no-metadata.parquet,584991,584991,78,64,0,14,0,0,0,data/cleaned/DoS-Wednesday-no-metadata-cleaned.parquet
+Infiltration-Thursday-no-metadata.parquet,207630,207630,78,64,0,14,0,0,0,data/cleaned/Infiltration-Thursday-no-metadata-cleaned.parquet
+Portscan-Friday-no-metadata.parquet,119522,119522,78,64,0,14,0,0,0,data/cleaned/Portscan-Friday-no-metadata-cleaned.parquet
+WebAttacks-Thursday-no-metadata.parquet,155820,155820,78,64,0,14,0,0,0,data/cleaned/WebAttacks-Thursday-no-metadata-cleaned.parquet

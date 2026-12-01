@@ -1,0 +1,113 @@
+file,feature,reason,verification,unique_values_before
+Benign-Monday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Benign-Monday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,662
+Benign-Monday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,844
+Benign-Monday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,32863
+Benign-Monday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,45284
+Benign-Monday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+Benign-Monday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1
+Botnet-Friday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Botnet-Friday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,505
+Botnet-Friday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,617
+Botnet-Friday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,16555
+Botnet-Friday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,21029
+Botnet-Friday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+Botnet-Friday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Bruteforce-Tuesday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,658
+Bruteforce-Tuesday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,828
+Bruteforce-Tuesday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,29206
+Bruteforce-Tuesday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,39974
+Bruteforce-Tuesday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+Bruteforce-Tuesday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1
+DDoS-Friday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+DDoS-Friday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,297
+DDoS-Friday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,367
+DDoS-Friday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,7401
+DDoS-Friday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,8655
+DDoS-Friday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+DDoS-Friday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1
+DoS-Wednesday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+DoS-Wednesday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,685
+DoS-Wednesday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,859
+DoS-Wednesday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,31471
+DoS-Wednesday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,41095
+DoS-Wednesday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+DoS-Wednesday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1
+Infiltration-Thursday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Infiltration-Thursday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,551
+Infiltration-Thursday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,678
+Infiltration-Thursday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,19496
+Infiltration-Thursday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,25195
+Infiltration-Thursday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+Infiltration-Thursday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,2
+Portscan-Friday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+Portscan-Friday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,384
+Portscan-Friday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,486
+Portscan-Friday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,12922
+Portscan-Friday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,15876
+Portscan-Friday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+Portscan-Friday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Bwd_PSH_Flags,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Bwd_URG_Flags,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Fwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Fwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Fwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Bwd_Avg_Bytes_Bulk,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Bwd_Avg_Packets_Bulk,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Bwd_Avg_Bulk_Rate,Constant feature,Verified constant before removal,1
+WebAttacks-Thursday-no-metadata.parquet,Subflow_Fwd_Packets,Exact duplicate feature,Verified identical to Total_Fwd_Packets before removal,488
+WebAttacks-Thursday-no-metadata.parquet,Subflow_Bwd_Packets,Exact duplicate feature,Verified identical to Total_Backward_Packets before removal,576
+WebAttacks-Thursday-no-metadata.parquet,Avg_Fwd_Segment_Size,Exact duplicate feature,Verified identical to Fwd_Packet_Length_Mean before removal,15505
+WebAttacks-Thursday-no-metadata.parquet,Avg_Bwd_Segment_Size,Exact duplicate feature,Verified identical to Bwd_Packet_Length_Mean before removal,19796
+WebAttacks-Thursday-no-metadata.parquet,SYN_Flag_Count,Exact duplicate feature,Verified identical to Fwd_PSH_Flags before removal,2
+WebAttacks-Thursday-no-metadata.parquet,CWE_Flag_Count,Exact duplicate feature,Verified identical to Fwd_URG_Flags before removal,1

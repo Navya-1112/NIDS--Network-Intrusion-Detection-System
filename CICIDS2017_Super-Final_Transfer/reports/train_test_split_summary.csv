@@ -1,0 +1,2 @@
+original_rows,original_columns,train_rows,test_rows,train_percentage,test_percentage,random_state,stratified,test_size,train_test_overlap
+2313810,64,1851049,462761,80.0000432187604,19.9999567812396,42,True,0.2,0

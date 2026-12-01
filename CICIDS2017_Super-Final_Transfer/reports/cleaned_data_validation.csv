@@ -1,0 +1,9 @@
+file,raw_rows,cleaned_rows,rows_match,raw_columns,cleaned_columns,expected_cleaned_columns,columns_match,label_present,missing_values,infinite_values,duplicate_rows,duplicate_column_names,remaining_removed_features,class_counts_match,status
+Benign-Monday-no-metadata.parquet,458831,458831,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+Botnet-Friday-no-metadata.parquet,176038,176038,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+Bruteforce-Tuesday-no-metadata.parquet,389714,389714,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+DDoS-Friday-no-metadata.parquet,221264,221264,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+DoS-Wednesday-no-metadata.parquet,584991,584991,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+Infiltration-Thursday-no-metadata.parquet,207630,207630,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+Portscan-Friday-no-metadata.parquet,119522,119522,True,78,64,64,True,True,0,0,0,[],[],True,PASS
+WebAttacks-Thursday-no-metadata.parquet,155820,155820,True,78,64,64,True,True,0,0,0,[],[],True,PASS

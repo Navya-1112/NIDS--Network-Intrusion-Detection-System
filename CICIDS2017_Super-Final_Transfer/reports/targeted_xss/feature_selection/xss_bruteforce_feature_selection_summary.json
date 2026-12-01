@@ -1,0 +1,23 @@
+{
+    "experiment": "XSS vs Web Attack - Brute Force feature selection",
+    "target_classes": [
+        "Web Attack - Brute Force",
+        "Web Attack - XSS"
+    ],
+    "random_state": 42,
+    "feature_sets_tested": {
+        "all_63_features": 63,
+        "top_20_features": 20,
+        "top_10_features": 10
+    },
+    "best_by_f1": {
+        "experiment": "all_63_features",
+        "number_of_features": 63,
+        "accuracy": 0.7028301886792453,
+        "precision": 0.5294117647058824,
+        "recall": 0.27692307692307694,
+        "f1_score": 0.36363636363636365,
+        "roc_auc": 0.722501308215594,
+        "pr_auc": 0.5316679819827773
+    }
+}

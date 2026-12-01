@@ -1,0 +1,18 @@
+check,expected,actual,status,overall_audit_status
+Training row count,1851049,1851049,PASS,PASS
+Testing row count,462761,462761,PASS,PASS
+Combined row count,2313810,2313810,PASS,PASS
+Training column count,64,64,PASS,PASS
+Testing column count,64,64,PASS,PASS
+Train/test schema equality,True,True,PASS,PASS
+Label column present in both datasets,True,True,PASS,PASS
+Train/test dtype consistency,0,0,PASS,PASS
+Non-numeric predictor columns,0,0,PASS,PASS
+Missing values in training predictors,0,0,PASS,PASS
+Missing values in testing predictors,0,0,PASS,PASS
+Infinite values in training predictors,0,0,PASS,PASS
+Infinite values in testing predictors,0,0,PASS,PASS
+Constant predictor features in training,0,0,PASS,PASS
+Constant predictor features in testing,0,0,PASS,PASS
+Classes absent from training,0,0,PASS,PASS
+Classes absent from testing,0,0,PASS,PASS

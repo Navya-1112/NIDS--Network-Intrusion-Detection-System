@@ -1,0 +1,23 @@
+file,label,count,percentage
+Benign-Monday-no-metadata.parquet,Benign,458831,100.0
+Botnet-Friday-no-metadata.parquet,Benign,174601,99.183699
+Botnet-Friday-no-metadata.parquet,Bot,1437,0.816301
+Bruteforce-Tuesday-no-metadata.parquet,Benign,380564,97.652124
+Bruteforce-Tuesday-no-metadata.parquet,FTP-Patator,5931,1.521885
+Bruteforce-Tuesday-no-metadata.parquet,SSH-Patator,3219,0.82599
+DDoS-Friday-no-metadata.parquet,DDoS,128014,57.855774
+DDoS-Friday-no-metadata.parquet,Benign,93250,42.144226
+DoS-Wednesday-no-metadata.parquet,Benign,391235,66.878807
+DoS-Wednesday-no-metadata.parquet,DoS Hulk,172846,29.546779
+DoS-Wednesday-no-metadata.parquet,DoS GoldenEye,10286,1.758318
+DoS-Wednesday-no-metadata.parquet,DoS slowloris,5385,0.920527
+DoS-Wednesday-no-metadata.parquet,DoS Slowhttptest,5228,0.893689
+DoS-Wednesday-no-metadata.parquet,Heartbleed,11,0.00188
+Infiltration-Thursday-no-metadata.parquet,Benign,207594,99.982661
+Infiltration-Thursday-no-metadata.parquet,Infiltration,36,0.017339
+Portscan-Friday-no-metadata.parquet,Benign,117566,98.363481
+Portscan-Friday-no-metadata.parquet,PortScan,1956,1.636519
+WebAttacks-Thursday-no-metadata.parquet,Benign,153677,98.624695
+WebAttacks-Thursday-no-metadata.parquet,Web Attack - Brute Force,1470,0.943396
+WebAttacks-Thursday-no-metadata.parquet,Web Attack - XSS,652,0.418432
+WebAttacks-Thursday-no-metadata.parquet,Web Attack - Sql Injection,21,0.013477

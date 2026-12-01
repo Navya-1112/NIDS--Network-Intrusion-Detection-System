@@ -1,0 +1,9 @@
+file,rows,columns,missing_values,infinite_values,duplicate_rows,number_of_classes
+Benign-Monday-no-metadata.parquet,458831,64,0,0,0,1
+Botnet-Friday-no-metadata.parquet,176038,64,0,0,0,2
+Bruteforce-Tuesday-no-metadata.parquet,389714,64,0,0,0,3
+DDoS-Friday-no-metadata.parquet,221264,64,0,0,0,2
+DoS-Wednesday-no-metadata.parquet,584991,64,0,0,0,6
+Infiltration-Thursday-no-metadata.parquet,207630,64,0,0,0,2
+Portscan-Friday-no-metadata.parquet,119522,64,0,0,0,2
+WebAttacks-Thursday-no-metadata.parquet,155820,64,0,0,0,4

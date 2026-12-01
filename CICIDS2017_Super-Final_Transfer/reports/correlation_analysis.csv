@@ -1,0 +1,405 @@
+file,feature_1,feature_2,correlation,absolute_correlation
+Benign-Monday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.9973989640177651,0.9973989640177651
+Benign-Monday-no-metadata.parquet,Flow Duration,Bwd IAT Total,0.9724272717953001,0.9724272717953001
+Benign-Monday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.9993221930024991,0.9993221930024991
+Benign-Monday-no-metadata.parquet,Total Fwd Packets,Bwd Packets Length Total,0.9990201983925788,0.9990201983925788
+Benign-Monday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+Benign-Monday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.9993221930024991,0.9993221930024991
+Benign-Monday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Bytes,0.9990201983925788,0.9990201983925788
+Benign-Monday-no-metadata.parquet,Total Fwd Packets,Fwd Act Data Packets,0.9995093069027424,0.9995093069027424
+Benign-Monday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9973112655477085,0.9973112655477085
+Benign-Monday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.9993221930024991,0.9993221930024991
+Benign-Monday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+Benign-Monday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9973112655477085,0.9973112655477085
+Benign-Monday-no-metadata.parquet,Total Backward Packets,Fwd Act Data Packets,0.9994533001660016,0.9994533001660016
+Benign-Monday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+Benign-Monday-no-metadata.parquet,Bwd Packets Length Total,Subflow Fwd Packets,0.9990201983925788,0.9990201983925788
+Benign-Monday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.9973112655477085,0.9973112655477085
+Benign-Monday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,1.0,1.0
+Benign-Monday-no-metadata.parquet,Bwd Packets Length Total,Fwd Act Data Packets,0.9984357437756004,0.9984357437756004
+Benign-Monday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+Benign-Monday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+Benign-Monday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.964210348772932,0.964210348772932
+Benign-Monday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9923808161939291,0.9923808161939291
+Benign-Monday-no-metadata.parquet,Fwd IAT Total,Bwd IAT Total,0.9693694195519714,0.9693694195519714
+Benign-Monday-no-metadata.parquet,Fwd IAT Mean,Fwd IAT Min,0.9733079913602609,0.9733079913602609
+Benign-Monday-no-metadata.parquet,Bwd IAT Mean,Bwd IAT Min,0.9698454887419232,0.9698454887419232
+Benign-Monday-no-metadata.parquet,Bwd IAT Max,Idle Max,0.9513756087347975,0.9513756087347975
+Benign-Monday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+Benign-Monday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9639519547763552,0.9639519547763552
+Benign-Monday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9961923204064107,0.9961923204064107
+Benign-Monday-no-metadata.parquet,RST Flag Count,ECE Flag Count,0.9931259839161665,0.9931259839161665
+Benign-Monday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.9993221930024991,0.9993221930024991
+Benign-Monday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Bytes,0.9990201983925788,0.9990201983925788
+Benign-Monday-no-metadata.parquet,Subflow Fwd Packets,Fwd Act Data Packets,0.9995093069027424,0.9995093069027424
+Benign-Monday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9973112655477085,0.9973112655477085
+Benign-Monday-no-metadata.parquet,Subflow Bwd Packets,Fwd Act Data Packets,0.9994533001660016,0.9994533001660016
+Benign-Monday-no-metadata.parquet,Subflow Bwd Bytes,Fwd Act Data Packets,0.9984357437756004,0.9984357437756004
+Benign-Monday-no-metadata.parquet,Idle Mean,Idle Max,0.9919272546439015,0.9919272546439015
+Benign-Monday-no-metadata.parquet,Idle Mean,Idle Min,0.9916182952642184,0.9916182952642184
+Benign-Monday-no-metadata.parquet,Idle Max,Idle Min,0.9683125709220866,0.9683125709220866
+Botnet-Friday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.9977702179451258,0.9977702179451258
+Botnet-Friday-no-metadata.parquet,Flow Duration,Bwd IAT Total,0.9732493018076266,0.9732493018076266
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.9995899064330038,0.9995899064330038
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Bwd Packets Length Total,0.9974690692956971,0.9974690692956971
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Fwd Header Length,0.9988654053443147,0.9988654053443147
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Bwd Header Length,0.9982573504572335,0.9982573504572335
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.9995899064330038,0.9995899064330038
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Bytes,0.9974734555844148,0.9974734555844148
+Botnet-Friday-no-metadata.parquet,Total Fwd Packets,Fwd Act Data Packets,0.9964008191398119,0.9964008191398119
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9962360165222948,0.9962360165222948
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Fwd Header Length,0.998525891390414,0.998525891390414
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Bwd Header Length,0.9988204460500595,0.9988204460500595
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.9995899064330038,0.9995899064330038
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9962401738073251,0.9962401738073251
+Botnet-Friday-no-metadata.parquet,Total Backward Packets,Fwd Act Data Packets,0.996180245519424,0.996180245519424
+Botnet-Friday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Bwd Packets Length Total,Fwd Header Length,0.9960579161209195,0.9960579161209195
+Botnet-Friday-no-metadata.parquet,Bwd Packets Length Total,Bwd Header Length,0.9957921391289211,0.9957921391289211
+Botnet-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Fwd Packets,0.9974690692956971,0.9974690692956971
+Botnet-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.9962360165222948,0.9962360165222948
+Botnet-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,0.9999998978936465,0.9999998978936465
+Botnet-Friday-no-metadata.parquet,Bwd Packets Length Total,Fwd Act Data Packets,0.9934114007310227,0.9934114007310227
+Botnet-Friday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.969468794377169,0.969468794377169
+Botnet-Friday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9927132314041541,0.9927132314041541
+Botnet-Friday-no-metadata.parquet,Flow IAT Max,Idle Mean,0.950466891653668,0.950466891653668
+Botnet-Friday-no-metadata.parquet,Flow IAT Max,Idle Max,0.957004839094709,0.957004839094709
+Botnet-Friday-no-metadata.parquet,Fwd IAT Total,Bwd IAT Total,0.9703225152055022,0.9703225152055022
+Botnet-Friday-no-metadata.parquet,Fwd IAT Mean,Fwd IAT Min,0.9709413654584864,0.9709413654584864
+Botnet-Friday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9549547436780009,0.9549547436780009
+Botnet-Friday-no-metadata.parquet,Bwd IAT Mean,Bwd IAT Min,0.9725994562351614,0.9725994562351614
+Botnet-Friday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Fwd Header Length,Bwd Header Length,0.9992402959099437,0.9992402959099437
+Botnet-Friday-no-metadata.parquet,Fwd Header Length,Subflow Fwd Packets,0.9988654053443147,0.9988654053443147
+Botnet-Friday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Packets,0.998525891390414,0.998525891390414
+Botnet-Friday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Bytes,0.996062435907743,0.996062435907743
+Botnet-Friday-no-metadata.parquet,Fwd Header Length,Fwd Act Data Packets,0.9913464584028069,0.9913464584028069
+Botnet-Friday-no-metadata.parquet,Bwd Header Length,Subflow Fwd Packets,0.9982573504572334,0.9982573504572334
+Botnet-Friday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Packets,0.9988204460500593,0.9988204460500593
+Botnet-Friday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Bytes,0.9957945057667076,0.9957945057667076
+Botnet-Friday-no-metadata.parquet,Bwd Header Length,Fwd Act Data Packets,0.991054183604292,0.991054183604292
+Botnet-Friday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9540002907765197,0.9540002907765197
+Botnet-Friday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9954669775651751,0.9954669775651751
+Botnet-Friday-no-metadata.parquet,RST Flag Count,ECE Flag Count,1.0,1.0
+Botnet-Friday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.9995899064330038,0.9995899064330038
+Botnet-Friday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Bytes,0.9974734555844148,0.9974734555844148
+Botnet-Friday-no-metadata.parquet,Subflow Fwd Packets,Fwd Act Data Packets,0.9964008191398119,0.9964008191398119
+Botnet-Friday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9962401738073251,0.9962401738073251
+Botnet-Friday-no-metadata.parquet,Subflow Bwd Packets,Fwd Act Data Packets,0.996180245519424,0.996180245519424
+Botnet-Friday-no-metadata.parquet,Subflow Bwd Bytes,Fwd Act Data Packets,0.993417039358805,0.993417039358805
+Botnet-Friday-no-metadata.parquet,Idle Mean,Idle Max,0.9931600423653264,0.9931600423653264
+Botnet-Friday-no-metadata.parquet,Idle Mean,Idle Min,0.9930692771204339,0.9930692771204339
+Botnet-Friday-no-metadata.parquet,Idle Max,Idle Min,0.973335865678019,0.973335865678019
+Bruteforce-Tuesday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.9984159496671131,0.9984159496671131
+Bruteforce-Tuesday-no-metadata.parquet,Flow Duration,Bwd IAT Total,0.9811065690583074,0.9811065690583074
+Bruteforce-Tuesday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.99947704292348,0.99947704292348
+Bruteforce-Tuesday-no-metadata.parquet,Total Fwd Packets,Bwd Packets Length Total,0.9981686838455435,0.9981686838455435
+Bruteforce-Tuesday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+Bruteforce-Tuesday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.99947704292348,0.99947704292348
+Bruteforce-Tuesday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Bytes,0.9981579144248313,0.9981579144248313
+Bruteforce-Tuesday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9970663999802418,0.9970663999802418
+Bruteforce-Tuesday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.99947704292348,0.99947704292348
+Bruteforce-Tuesday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+Bruteforce-Tuesday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9970560003710751,0.9970560003710751
+Bruteforce-Tuesday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Packets Length Total,Subflow Fwd Packets,0.9981686838455435,0.9981686838455435
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.9970663999802418,0.9970663999802418
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,0.999999797471404,0.999999797471404
+Bruteforce-Tuesday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+Bruteforce-Tuesday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.9648685474900829,0.9648685474900829
+Bruteforce-Tuesday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9956556242704229,0.9956556242704229
+Bruteforce-Tuesday-no-metadata.parquet,Flow IAT Max,Idle Max,0.9529092666069438,0.9529092666069438
+Bruteforce-Tuesday-no-metadata.parquet,Fwd IAT Total,Bwd IAT Total,0.9790076689385369,0.9790076689385369
+Bruteforce-Tuesday-no-metadata.parquet,Fwd IAT Mean,Fwd IAT Min,0.9699610521424487,0.9699610521424487
+Bruteforce-Tuesday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9516215004857876,0.9516215004857876
+Bruteforce-Tuesday-no-metadata.parquet,Bwd IAT Mean,Bwd IAT Min,0.9697071570804262,0.9697071570804262
+Bruteforce-Tuesday-no-metadata.parquet,Bwd IAT Max,Idle Mean,0.9710709588906943,0.9710709588906943
+Bruteforce-Tuesday-no-metadata.parquet,Bwd IAT Max,Idle Max,0.976895551294522,0.976895551294522
+Bruteforce-Tuesday-no-metadata.parquet,Bwd IAT Max,Idle Min,0.9518595382086449,0.9518595382086449
+Bruteforce-Tuesday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+Bruteforce-Tuesday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9641066397366351,0.9641066397366351
+Bruteforce-Tuesday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9970102530557092,0.9970102530557092
+Bruteforce-Tuesday-no-metadata.parquet,RST Flag Count,ECE Flag Count,0.9966819620476989,0.9966819620476989
+Bruteforce-Tuesday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.99947704292348,0.99947704292348
+Bruteforce-Tuesday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Bytes,0.9981579144248313,0.9981579144248313
+Bruteforce-Tuesday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9970560003710751,0.9970560003710751
+Bruteforce-Tuesday-no-metadata.parquet,Idle Mean,Idle Max,0.992951588271257,0.992951588271257
+Bruteforce-Tuesday-no-metadata.parquet,Idle Mean,Idle Min,0.9929448848726012,0.9929448848726012
+Bruteforce-Tuesday-no-metadata.parquet,Idle Max,Idle Min,0.9727934095101989,0.9727934095101989
+DDoS-Friday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.997046976684274,0.997046976684274
+DDoS-Friday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.9568050167099361,0.9568050167099361
+DDoS-Friday-no-metadata.parquet,Total Fwd Packets,Fwd Header Length,0.9684314821437201,0.9684314821437201
+DDoS-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.9568050167099361,0.9568050167099361
+DDoS-Friday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9704269962817641,0.9704269962817641
+DDoS-Friday-no-metadata.parquet,Total Backward Packets,Bwd Header Length,0.975581289674995,0.975581289674995
+DDoS-Friday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.9568050167099361,0.9568050167099361
+DDoS-Friday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9704269962817641,0.9704269962817641
+DDoS-Friday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.9704269962817641,0.9704269962817641
+DDoS-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Fwd Packet Length Max,Fwd Packet Length Std,0.9916974250468399,0.9916974250468399
+DDoS-Friday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Bwd Packet Length Max,Bwd Packet Length Mean,0.9610288046942932,0.9610288046942932
+DDoS-Friday-no-metadata.parquet,Bwd Packet Length Max,Bwd Packet Length Std,0.9926121409189155,0.9926121409189155
+DDoS-Friday-no-metadata.parquet,Bwd Packet Length Max,Avg Bwd Segment Size,0.9610288046942932,0.9610288046942932
+DDoS-Friday-no-metadata.parquet,Bwd Packet Length Mean,Bwd Packet Length Std,0.9555745682468946,0.9555745682468946
+DDoS-Friday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Bwd Packet Length Std,Avg Bwd Segment Size,0.9555745682468947,0.9555745682468947
+DDoS-Friday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.9711047070058438,0.9711047070058438
+DDoS-Friday-no-metadata.parquet,Flow IAT Std,Flow IAT Max,0.9779385216183122,0.9779385216183122
+DDoS-Friday-no-metadata.parquet,Flow IAT Std,Fwd IAT Max,0.9691944853292513,0.9691944853292513
+DDoS-Friday-no-metadata.parquet,Flow IAT Std,Idle Max,0.9757456646732157,0.9757456646732157
+DDoS-Friday-no-metadata.parquet,Flow IAT Max,Fwd IAT Std,0.971513670885655,0.971513670885655
+DDoS-Friday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9952656148914224,0.9952656148914224
+DDoS-Friday-no-metadata.parquet,Flow IAT Max,Idle Max,0.997258452061511,0.997258452061511
+DDoS-Friday-no-metadata.parquet,Fwd IAT Std,Fwd IAT Max,0.9804003970334103,0.9804003970334103
+DDoS-Friday-no-metadata.parquet,Fwd IAT Std,Idle Max,0.9697075633581121,0.9697075633581121
+DDoS-Friday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9929604538709561,0.9929604538709561
+DDoS-Friday-no-metadata.parquet,Bwd IAT Std,Bwd IAT Max,0.95853361699903,0.95853361699903
+DDoS-Friday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Fwd Header Length,Bwd Header Length,0.9526664587796567,0.9526664587796567
+DDoS-Friday-no-metadata.parquet,Fwd Header Length,Subflow Fwd Packets,0.9684314821437201,0.9684314821437201
+DDoS-Friday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Packets,0.975581289674995,0.975581289674995
+DDoS-Friday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9838115415767748,0.9838115415767748
+DDoS-Friday-no-metadata.parquet,Packet Length Mean,Packet Length Std,0.9505107651355481,0.9505107651355481
+DDoS-Friday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9993954921824735,0.9993954921824735
+DDoS-Friday-no-metadata.parquet,Packet Length Std,Avg Packet Size,0.9500738352252187,0.9500738352252187
+DDoS-Friday-no-metadata.parquet,RST Flag Count,ECE Flag Count,1.0,1.0
+DDoS-Friday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.9568050167099361,0.9568050167099361
+DDoS-Friday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9704269962817641,0.9704269962817641
+DDoS-Friday-no-metadata.parquet,Active Mean,Active Min,0.9826544893940702,0.9826544893940702
+DDoS-Friday-no-metadata.parquet,Idle Mean,Idle Max,0.9523671483721757,0.9523671483721757
+DoS-Wednesday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.9992101656416973,0.9992101656416973
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.9989002207918786,0.9989002207918786
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Bwd Packets Length Total,0.995874695054249,0.995874695054249
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Fwd Header Length,0.9997686131629834,0.9997686131629834
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Bwd Header Length,0.9988242961208161,0.9988242961208161
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.9989002207918786,0.9989002207918786
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Bytes,0.9958576219164409,0.9958576219164409
+DoS-Wednesday-no-metadata.parquet,Total Fwd Packets,Fwd Act Data Packets,0.9996604099510095,0.9996604099510095
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9926305984730351,0.9926305984730351
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Fwd Header Length,0.9990465444925993,0.9990465444925993
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Bwd Header Length,0.999933463733589,0.999933463733589
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.9989002207918785,0.9989002207918785
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9926184344009167,0.9926184344009167
+DoS-Wednesday-no-metadata.parquet,Total Backward Packets,Fwd Act Data Packets,0.9984067238014283,0.9984067238014283
+DoS-Wednesday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+DoS-Wednesday-no-metadata.parquet,Bwd Packets Length Total,Fwd Header Length,0.9947605314989986,0.9947605314989986
+DoS-Wednesday-no-metadata.parquet,Bwd Packets Length Total,Bwd Header Length,0.9925452914045791,0.9925452914045791
+DoS-Wednesday-no-metadata.parquet,Bwd Packets Length Total,Subflow Fwd Packets,0.995874695054249,0.995874695054249
+DoS-Wednesday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.992630598473035,0.992630598473035
+DoS-Wednesday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,0.999999796278317,0.999999796278317
+DoS-Wednesday-no-metadata.parquet,Bwd Packets Length Total,Fwd Act Data Packets,0.9962859589497078,0.9962859589497078
+DoS-Wednesday-no-metadata.parquet,Fwd Packet Length Max,Fwd Packet Length Std,0.9673960250826904,0.9673960250826904
+DoS-Wednesday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Max,Bwd Packet Length Mean,0.9579784770965977,0.9579784770965977
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Max,Bwd Packet Length Std,0.9869863691004309,0.9869863691004309
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Max,Packet Length Max,0.9801409915294186,0.9801409915294186
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Max,Packet Length Std,0.9710183947797254,0.9710183947797254
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Max,Avg Bwd Segment Size,0.9579784770965977,0.9579784770965977
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Mean,Bwd Packet Length Std,0.950744579320116,0.950744579320116
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Mean,Packet Length Std,0.9534025023406266,0.9534025023406266
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Std,Packet Length Max,0.967820089877045,0.967820089877045
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Std,Packet Length Std,0.9711421173934436,0.9711421173934436
+DoS-Wednesday-no-metadata.parquet,Bwd Packet Length Std,Avg Bwd Segment Size,0.9507445793201161,0.9507445793201161
+DoS-Wednesday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.9656695653032882,0.9656695653032882
+DoS-Wednesday-no-metadata.parquet,Flow IAT Std,Flow IAT Max,0.9629533185237564,0.9629533185237564
+DoS-Wednesday-no-metadata.parquet,Flow IAT Std,Fwd IAT Max,0.9623855037291014,0.9623855037291014
+DoS-Wednesday-no-metadata.parquet,Flow IAT Std,Idle Mean,0.9548666972443234,0.9548666972443234
+DoS-Wednesday-no-metadata.parquet,Flow IAT Std,Idle Max,0.9589322762122807,0.9589322762122807
+DoS-Wednesday-no-metadata.parquet,Flow IAT Max,Fwd IAT Std,0.9556964760318861,0.9556964760318861
+DoS-Wednesday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9994303044553635,0.9994303044553635
+DoS-Wednesday-no-metadata.parquet,Flow IAT Max,Idle Mean,0.9919124285121226,0.9919124285121226
+DoS-Wednesday-no-metadata.parquet,Flow IAT Max,Idle Max,0.9965544815540761,0.9965544815540761
+DoS-Wednesday-no-metadata.parquet,Flow IAT Max,Idle Min,0.9801105426807966,0.9801105426807966
+DoS-Wednesday-no-metadata.parquet,Fwd IAT Std,Fwd IAT Max,0.956206496178684,0.956206496178684
+DoS-Wednesday-no-metadata.parquet,Fwd IAT Std,Idle Mean,0.9526385979293573,0.9526385979293573
+DoS-Wednesday-no-metadata.parquet,Fwd IAT Std,Idle Max,0.955222294220681,0.955222294220681
+DoS-Wednesday-no-metadata.parquet,Fwd IAT Max,Idle Mean,0.9918464863341,0.9918464863341
+DoS-Wednesday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9964571340895392,0.9964571340895392
+DoS-Wednesday-no-metadata.parquet,Fwd IAT Max,Idle Min,0.9800687912253546,0.9800687912253546
+DoS-Wednesday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+DoS-Wednesday-no-metadata.parquet,Fwd Header Length,Bwd Header Length,0.9990972659418127,0.9990972659418127
+DoS-Wednesday-no-metadata.parquet,Fwd Header Length,Subflow Fwd Packets,0.9997686131629834,0.9997686131629834
+DoS-Wednesday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Packets,0.9990465444925993,0.9990465444925993
+DoS-Wednesday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Bytes,0.9947446656528866,0.9947446656528866
+DoS-Wednesday-no-metadata.parquet,Fwd Header Length,Fwd Act Data Packets,0.9989547414098422,0.9989547414098422
+DoS-Wednesday-no-metadata.parquet,Bwd Header Length,Subflow Fwd Packets,0.9988242961208162,0.9988242961208162
+DoS-Wednesday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Packets,0.999933463733589,0.999933463733589
+DoS-Wednesday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Bytes,0.9925331508926226,0.9925331508926226
+DoS-Wednesday-no-metadata.parquet,Bwd Header Length,Fwd Act Data Packets,0.9981366536302415,0.9981366536302415
+DoS-Wednesday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9883894526380813,0.9883894526380813
+DoS-Wednesday-no-metadata.parquet,Packet Length Mean,Packet Length Std,0.9524637139685659,0.9524637139685659
+DoS-Wednesday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9988694131707649,0.9988694131707649
+DoS-Wednesday-no-metadata.parquet,Packet Length Std,Avg Packet Size,0.9511215682986421,0.9511215682986421
+DoS-Wednesday-no-metadata.parquet,Packet Length Std,Avg Bwd Segment Size,0.9534025023406266,0.9534025023406266
+DoS-Wednesday-no-metadata.parquet,RST Flag Count,ECE Flag Count,0.9978692188939862,0.9978692188939862
+DoS-Wednesday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.9989002207918786,0.9989002207918786
+DoS-Wednesday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Bytes,0.9958576219164409,0.9958576219164409
+DoS-Wednesday-no-metadata.parquet,Subflow Fwd Packets,Fwd Act Data Packets,0.9996604099510095,0.9996604099510095
+DoS-Wednesday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9926184344009167,0.9926184344009167
+DoS-Wednesday-no-metadata.parquet,Subflow Bwd Packets,Fwd Act Data Packets,0.9984067238014283,0.9984067238014283
+DoS-Wednesday-no-metadata.parquet,Subflow Bwd Bytes,Fwd Act Data Packets,0.9962685614935642,0.9962685614935642
+DoS-Wednesday-no-metadata.parquet,Idle Mean,Idle Max,0.9953180656611982,0.9953180656611982
+DoS-Wednesday-no-metadata.parquet,Idle Mean,Idle Min,0.9961817353314976,0.9961817353314976
+DoS-Wednesday-no-metadata.parquet,Idle Max,Idle Min,0.9834475335318424,0.9834475335318424
+Infiltration-Thursday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.9979532555819765,0.9979532555819765
+Infiltration-Thursday-no-metadata.parquet,Flow Duration,Bwd IAT Total,0.9855737336410496,0.9855737336410496
+Infiltration-Thursday-no-metadata.parquet,Total Fwd Packets,Fwd Header Length,0.976838770202286,0.976838770202286
+Infiltration-Thursday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9590454829360728,0.9590454829360728
+Infiltration-Thursday-no-metadata.parquet,Total Backward Packets,Fwd Header Length,0.9520933783191303,0.9520933783191303
+Infiltration-Thursday-no-metadata.parquet,Total Backward Packets,Bwd Header Length,0.9779351550891755,0.9779351550891755
+Infiltration-Thursday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9590477097471133,0.9590477097471133
+Infiltration-Thursday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,0.9999996607063395,0.9999996607063395
+Infiltration-Thursday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.9590454829360728,0.9590454829360728
+Infiltration-Thursday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,0.9999997129259753,0.9999997129259753
+Infiltration-Thursday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.9644711355687756,0.9644711355687756
+Infiltration-Thursday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9947058614741469,0.9947058614741469
+Infiltration-Thursday-no-metadata.parquet,Flow IAT Max,Idle Mean,0.9616826666762386,0.9616826666762386
+Infiltration-Thursday-no-metadata.parquet,Flow IAT Max,Idle Max,0.9688395132890809,0.9688395132890809
+Infiltration-Thursday-no-metadata.parquet,Fwd IAT Total,Bwd IAT Total,0.9829659336629505,0.9829659336629505
+Infiltration-Thursday-no-metadata.parquet,Fwd IAT Mean,Fwd IAT Min,0.9660973694644984,0.9660973694644984
+Infiltration-Thursday-no-metadata.parquet,Fwd IAT Max,Idle Mean,0.9599578146053823,0.9599578146053823
+Infiltration-Thursday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9666983306335387,0.9666983306335387
+Infiltration-Thursday-no-metadata.parquet,Bwd IAT Mean,Bwd IAT Min,0.9654805985440607,0.9654805985440607
+Infiltration-Thursday-no-metadata.parquet,Bwd IAT Max,Idle Mean,0.9636002869661107,0.9636002869661107
+Infiltration-Thursday-no-metadata.parquet,Bwd IAT Max,Idle Max,0.9708318154344419,0.9708318154344419
+Infiltration-Thursday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Fwd URG Flags,CWE Flag Count,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Fwd Header Length,Subflow Fwd Packets,0.9768387702022859,0.9768387702022859
+Infiltration-Thursday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Packets,0.9520933783191303,0.9520933783191303
+Infiltration-Thursday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Packets,0.9779351550891757,0.9779351550891757
+Infiltration-Thursday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9651409693659211,0.9651409693659211
+Infiltration-Thursday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9970480147880154,0.9970480147880154
+Infiltration-Thursday-no-metadata.parquet,RST Flag Count,ECE Flag Count,1.0,1.0
+Infiltration-Thursday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9590477097471133,0.9590477097471133
+Infiltration-Thursday-no-metadata.parquet,Idle Mean,Idle Max,0.9926145795068455,0.9926145795068455
+Infiltration-Thursday-no-metadata.parquet,Idle Mean,Idle Min,0.9928559041297392,0.9928559041297392
+Infiltration-Thursday-no-metadata.parquet,Idle Max,Idle Min,0.9723702702361239,0.9723702702361239
+Portscan-Friday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.998711966656825,0.998711966656825
+Portscan-Friday-no-metadata.parquet,Flow Duration,Bwd IAT Total,0.9872596771759787,0.9872596771759787
+Portscan-Friday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.96247114257554,0.96247114257554
+Portscan-Friday-no-metadata.parquet,Total Fwd Packets,Bwd Packets Length Total,0.950905677116748,0.950905677116748
+Portscan-Friday-no-metadata.parquet,Total Fwd Packets,Fwd Header Length,0.9630678924360914,0.9630678924360914
+Portscan-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.96247114257554,0.96247114257554
+Portscan-Friday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Bytes,0.950905677116748,0.950905677116748
+Portscan-Friday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9800193001791179,0.9800193001791179
+Portscan-Friday-no-metadata.parquet,Total Backward Packets,Bwd Header Length,0.9731482482256892,0.9731482482256892
+Portscan-Friday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.96247114257554,0.96247114257554
+Portscan-Friday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9800193001791179,0.9800193001791179
+Portscan-Friday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Bwd Packets Length Total,Bwd Header Length,0.9560771890501881,0.9560771890501881
+Portscan-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Fwd Packets,0.950905677116748,0.950905677116748
+Portscan-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.980019300179118,0.980019300179118
+Portscan-Friday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.9695290649174616,0.9695290649174616
+Portscan-Friday-no-metadata.parquet,Flow IAT Mean,Flow IAT Std,0.9585125246789686,0.9585125246789686
+Portscan-Friday-no-metadata.parquet,Flow IAT Mean,Fwd IAT Mean,0.980012750120812,0.980012750120812
+Portscan-Friday-no-metadata.parquet,Flow IAT Std,Fwd IAT Mean,0.9509883407504648,0.9509883407504648
+Portscan-Friday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9966186020598169,0.9966186020598169
+Portscan-Friday-no-metadata.parquet,Flow IAT Max,Bwd IAT Max,0.9562190009965763,0.9562190009965763
+Portscan-Friday-no-metadata.parquet,Flow IAT Max,Idle Mean,0.9732204956683045,0.9732204956683045
+Portscan-Friday-no-metadata.parquet,Flow IAT Max,Idle Max,0.9788520519994649,0.9788520519994649
+Portscan-Friday-no-metadata.parquet,Flow IAT Max,Idle Min,0.9568626978360333,0.9568626978360333
+Portscan-Friday-no-metadata.parquet,Fwd IAT Total,Bwd IAT Total,0.985541816193101,0.985541816193101
+Portscan-Friday-no-metadata.parquet,Fwd IAT Mean,Fwd IAT Min,0.9671232272382905,0.9671232272382905
+Portscan-Friday-no-metadata.parquet,Fwd IAT Mean,Bwd IAT Mean,0.963384447715041,0.963384447715041
+Portscan-Friday-no-metadata.parquet,Fwd IAT Max,Bwd IAT Max,0.9524790492830796,0.9524790492830796
+Portscan-Friday-no-metadata.parquet,Fwd IAT Max,Idle Mean,0.9723893255744395,0.9723893255744395
+Portscan-Friday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9781239431892654,0.9781239431892654
+Portscan-Friday-no-metadata.parquet,Fwd IAT Max,Idle Min,0.9558900637056363,0.9558900637056363
+Portscan-Friday-no-metadata.parquet,Bwd IAT Mean,Bwd IAT Min,0.9682749783866572,0.9682749783866572
+Portscan-Friday-no-metadata.parquet,Bwd IAT Max,Idle Mean,0.9677858251004609,0.9677858251004609
+Portscan-Friday-no-metadata.parquet,Bwd IAT Max,Idle Max,0.9730789064223361,0.9730789064223361
+Portscan-Friday-no-metadata.parquet,Bwd IAT Max,Idle Min,0.9512464491064592,0.9512464491064592
+Portscan-Friday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Fwd Header Length,Bwd Header Length,0.9525086414760288,0.9525086414760288
+Portscan-Friday-no-metadata.parquet,Fwd Header Length,Subflow Fwd Packets,0.9630678924360914,0.9630678924360914
+Portscan-Friday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Packets,0.9731482482256893,0.9731482482256893
+Portscan-Friday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Bytes,0.9560771890501883,0.9560771890501883
+Portscan-Friday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9690702680773642,0.9690702680773642
+Portscan-Friday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9961221397676353,0.9961221397676353
+Portscan-Friday-no-metadata.parquet,RST Flag Count,ECE Flag Count,1.0,1.0
+Portscan-Friday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.96247114257554,0.96247114257554
+Portscan-Friday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Bytes,0.950905677116748,0.950905677116748
+Portscan-Friday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9800193001791179,0.9800193001791179
+Portscan-Friday-no-metadata.parquet,Idle Mean,Idle Max,0.9942626763057841,0.9942626763057841
+Portscan-Friday-no-metadata.parquet,Idle Mean,Idle Min,0.9939662470212142,0.9939662470212142
+Portscan-Friday-no-metadata.parquet,Idle Max,Idle Min,0.9774374442581397,0.9774374442581397
+WebAttacks-Thursday-no-metadata.parquet,Flow Duration,Fwd IAT Total,0.9984731652505494,0.9984731652505494
+WebAttacks-Thursday-no-metadata.parquet,Flow Duration,Bwd IAT Total,0.9812506560830521,0.9812506560830521
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Total Backward Packets,0.9986973180025738,0.9986973180025738
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Bwd Packets Length Total,0.9936827485517734,0.9936827485517734
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Fwd Header Length,0.9997211269818249,0.9997211269818249
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Bwd Header Length,0.9980920587781571,0.9980920587781571
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Subflow Fwd Packets,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Packets,0.9986973180025738,0.9986973180025738
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Subflow Bwd Bytes,0.9936818783132142,0.9936818783132142
+WebAttacks-Thursday-no-metadata.parquet,Total Fwd Packets,Fwd Act Data Packets,0.9993130470553941,0.9993130470553941
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Bwd Packets Length Total,0.9871002692027893,0.9871002692027893
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Fwd Header Length,0.9989689386559606,0.9989689386559606
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Bwd Header Length,0.9996427217613736,0.9996427217613736
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Subflow Fwd Packets,0.998697318002574,0.998697318002574
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Packets,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Subflow Bwd Bytes,0.9870958256769256,0.9870958256769256
+WebAttacks-Thursday-no-metadata.parquet,Total Backward Packets,Fwd Act Data Packets,0.9974226441395733,0.9974226441395733
+WebAttacks-Thursday-no-metadata.parquet,Fwd Packets Length Total,Subflow Fwd Bytes,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packets Length Total,Fwd Header Length,0.9924531769528269,0.9924531769528269
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packets Length Total,Bwd Header Length,0.9865695654739848,0.9865695654739848
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packets Length Total,Subflow Fwd Packets,0.9936827485517734,0.9936827485517734
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Packets,0.9871002692027893,0.9871002692027893
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packets Length Total,Subflow Bwd Bytes,0.999999802667581,0.999999802667581
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packets Length Total,Fwd Act Data Packets,0.9937498140101598,0.9937498140101598
+WebAttacks-Thursday-no-metadata.parquet,Fwd Packet Length Mean,Avg Fwd Segment Size,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Bwd Packet Length Mean,Avg Bwd Segment Size,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Flow Packets/s,Fwd Packets/s,0.9668948857295634,0.9668948857295634
+WebAttacks-Thursday-no-metadata.parquet,Flow IAT Max,Fwd IAT Max,0.9948022032602658,0.9948022032602658
+WebAttacks-Thursday-no-metadata.parquet,Flow IAT Max,Idle Mean,0.95440052994158,0.95440052994158
+WebAttacks-Thursday-no-metadata.parquet,Flow IAT Max,Idle Max,0.9593589232461062,0.9593589232461062
+WebAttacks-Thursday-no-metadata.parquet,Fwd IAT Total,Bwd IAT Total,0.9792129221694462,0.9792129221694462
+WebAttacks-Thursday-no-metadata.parquet,Fwd IAT Mean,Fwd IAT Min,0.969829284175295,0.969829284175295
+WebAttacks-Thursday-no-metadata.parquet,Fwd IAT Max,Idle Mean,0.9533349099937906,0.9533349099937906
+WebAttacks-Thursday-no-metadata.parquet,Fwd IAT Max,Idle Max,0.9582267914900059,0.9582267914900059
+WebAttacks-Thursday-no-metadata.parquet,Bwd IAT Mean,Bwd IAT Min,0.9715633463447003,0.9715633463447003
+WebAttacks-Thursday-no-metadata.parquet,Bwd IAT Max,Idle Mean,0.9586792407226512,0.9586792407226512
+WebAttacks-Thursday-no-metadata.parquet,Bwd IAT Max,Idle Max,0.9630961453843706,0.9630961453843706
+WebAttacks-Thursday-no-metadata.parquet,Fwd PSH Flags,SYN Flag Count,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Fwd Header Length,Bwd Header Length,0.9988964142008142,0.9988964142008142
+WebAttacks-Thursday-no-metadata.parquet,Fwd Header Length,Subflow Fwd Packets,0.9997211269818249,0.9997211269818249
+WebAttacks-Thursday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Packets,0.9989689386559606,0.9989689386559606
+WebAttacks-Thursday-no-metadata.parquet,Fwd Header Length,Subflow Bwd Bytes,0.9924526645398563,0.9924526645398563
+WebAttacks-Thursday-no-metadata.parquet,Fwd Header Length,Fwd Act Data Packets,0.9982155796386274,0.9982155796386274
+WebAttacks-Thursday-no-metadata.parquet,Bwd Header Length,Subflow Fwd Packets,0.9980920587781571,0.9980920587781571
+WebAttacks-Thursday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Packets,0.9996427217613737,0.9996427217613737
+WebAttacks-Thursday-no-metadata.parquet,Bwd Header Length,Subflow Bwd Bytes,0.986564375577392,0.986564375577392
+WebAttacks-Thursday-no-metadata.parquet,Bwd Header Length,Fwd Act Data Packets,0.9958847443711938,0.9958847443711938
+WebAttacks-Thursday-no-metadata.parquet,Packet Length Max,Packet Length Std,0.9634673840847341,0.9634673840847341
+WebAttacks-Thursday-no-metadata.parquet,Packet Length Mean,Avg Packet Size,0.9956126029893845,0.9956126029893845
+WebAttacks-Thursday-no-metadata.parquet,RST Flag Count,ECE Flag Count,1.0,1.0
+WebAttacks-Thursday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Packets,0.9986973180025738,0.9986973180025738
+WebAttacks-Thursday-no-metadata.parquet,Subflow Fwd Packets,Subflow Bwd Bytes,0.9936818783132142,0.9936818783132142
+WebAttacks-Thursday-no-metadata.parquet,Subflow Fwd Packets,Fwd Act Data Packets,0.9993130470553941,0.9993130470553941
+WebAttacks-Thursday-no-metadata.parquet,Subflow Bwd Packets,Subflow Bwd Bytes,0.9870958256769256,0.9870958256769256
+WebAttacks-Thursday-no-metadata.parquet,Subflow Bwd Packets,Fwd Act Data Packets,0.9974226441395733,0.9974226441395733
+WebAttacks-Thursday-no-metadata.parquet,Subflow Bwd Bytes,Fwd Act Data Packets,0.9937497942583337,0.9937497942583337
+WebAttacks-Thursday-no-metadata.parquet,Idle Mean,Idle Max,0.9948431254815979,0.9948431254815979
+WebAttacks-Thursday-no-metadata.parquet,Idle Mean,Idle Min,0.9945910132677481,0.9945910132677481
+WebAttacks-Thursday-no-metadata.parquet,Idle Max,Idle Min,0.9798294266206005,0.9798294266206005

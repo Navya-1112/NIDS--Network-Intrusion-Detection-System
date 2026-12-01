@@ -1,0 +1,77 @@
+CICIDS2017 MULTICLASS SUPERVISED IDS — FINAL EXPERIMENTAL REPORT
+======================================================================
+
+1. DATASET AND EXPERIMENT SETUP
+----------------------------------------------------------------------
+Training samples : 1,851,049
+Testing samples  : 462,761
+Predictor features : 63
+Number of classes : 15
+
+2. MULTICLASS MODEL COMPARISON
+----------------------------------------------------------------------
+logistic: Accuracy=0.5305, Macro F1=0.1990, Weighted F1=0.6472
+random_forest: Accuracy=0.9979, Macro F1=0.8429, Weighted F1=0.9980
+mlp: Accuracy=0.8618, Macro F1=0.3824, Weighted F1=0.9043
+xgboost: Accuracy=0.9986, Macro F1=0.8746, Weighted F1=0.9987
+
+3. BEST MULTICLASS MODEL
+----------------------------------------------------------------------
+Best model by Macro F1: xgboost
+Macro F1: 0.8746
+Accuracy: 0.9986
+
+4. XGBOOST CLASS-WISE FINDINGS
+----------------------------------------------------------------------
+Lowest-performing classes by F1:
+- Web Attack - XSS: F1=0.4198, Recall=0.3923, Support=130
+- Web Attack - Sql Injection: F1=0.5455, Recall=0.7500, Support=4
+- Bot: F1=0.6682, Recall=0.9826, Support=287
+- Web Attack - Brute Force: F1=0.7586, Recall=0.7857, Support=294
+- Infiltration: F1=0.9231, Recall=0.8571, Support=7
+
+5. DIFFICULT CLASS-PAIR FINDINGS
+----------------------------------------------------------------------
+- xss_vs_bruteforce: Accuracy=0.6981, F1=0.4286, ROC-AUC=0.7174
+- dos_hulk_vs_goldeneye: Accuracy=0.9998, F1=0.9999, ROC-AUC=1.0000
+- bot_vs_benign: Accuracy=0.9986, F1=0.5104, ROC-AUC=0.9996
+- portscan_vs_dos_hulk: Accuracy=0.9997, F1=0.9871, ROC-AUC=1.0000
+
+6. XSS VS BRUTE FORCE FEATURE ANALYSIS
+----------------------------------------------------------------------
+Top features based on Mutual Information:
+- Flow_Duration: 0.091099
+- Bwd_Packets_s: 0.089083
+- Fwd_Packets_s: 0.088659
+- Fwd_IAT_Mean: 0.087725
+- Flow_Packets_s: 0.087238
+- Fwd_IAT_Total: 0.086991
+- Flow_IAT_Mean: 0.085357
+- Flow_IAT_Max: 0.080425
+- Init_Bwd_Win_Bytes: 0.077909
+- Fwd_IAT_Max: 0.069311
+
+7. XSS DETECTION THRESHOLD ANALYSIS
+----------------------------------------------------------------------
+Default threshold 0.50: Precision=0.5529, Recall=0.3615, F1=0.4372
+Best F1 threshold: 0.2, F1=0.5598
+Best recall threshold: 0.1, Recall=0.9077
+
+8. STABILITY ANALYSIS
+----------------------------------------------------------------------
+XGBoost stability experiment completed.
+experiment: XGBoost stability analysis
+description: Repeated stratified sampling and validation using different random states.
+sample_size: 500000
+validation_size: 100000
+predictor_features: 63
+number_of_classes: 15
+
+9. OVERALL CONCLUSION
+----------------------------------------------------------------------
+The multiclass experiments show that tree-based models perform substantially better than Logistic Regression and MLP for this CICIDS2017 feature representation.
+XGBoost achieved the strongest overall multiclass performance among the evaluated models based on Macro F1.
+However, class-wise analysis shows that overall accuracy alone does not represent performance equally across all attack types.
+Web Attack - XSS, Web Attack - Brute Force and Bot remain more difficult classes compared with the major traffic classes.
+The targeted XSS analysis demonstrates a precision-recall trade-off when changing the classification threshold.
+Therefore, IDS evaluation should consider accuracy together with class-wise precision, recall, F1-score, confusion matrices and threshold-dependent detection performance.

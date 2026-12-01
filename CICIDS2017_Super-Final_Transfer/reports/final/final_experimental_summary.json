@@ -1,0 +1,80 @@
+{
+    "project": "CICIDS2017 Multiclass Supervised IDS",
+    "step": 25,
+    "dataset": {
+        "training_rows": 1851049,
+        "testing_rows": 462761,
+        "predictor_features": 63,
+        "classes": 15
+    },
+    "multiclass_models": {
+        "logistic": {
+            "accuracy": 0.5305071084209776,
+            "macro_precision": 0.186694793011207,
+            "macro_recall": 0.6975138871702191,
+            "macro_f1": 0.198976440915691,
+            "weighted_f1": 0.6471644920427986
+        },
+        "random_forest": {
+            "accuracy": 0.9979190121898776,
+            "macro_precision": 0.8972607405708966,
+            "macro_recall": 0.8364774403517831,
+            "macro_f1": 0.8428606554654672,
+            "weighted_f1": 0.9979841487394334
+        },
+        "mlp": {
+            "accuracy": 0.8617580133157289,
+            "macro_precision": 0.3135203691157163,
+            "macro_recall": 0.822972834539728,
+            "macro_f1": 0.3824381926620534,
+            "weighted_f1": 0.9043459791152224
+        },
+        "xgboost": {
+            "accuracy": 0.9985564902833212,
+            "macro_precision": 0.8521500838710715,
+            "macro_recall": 0.9140706750214674,
+            "macro_f1": 0.8745814986016784,
+            "weighted_f1": 0.998652277946689
+        }
+    },
+    "xgboost_analysis": {
+        "per_class_analysis_available": true,
+        "stability_analysis_available": true,
+        "per_class_stability_available": true
+    },
+    "targeted_analysis": {
+        "xss_vs_bruteforce": true,
+        "feature_importance": true,
+        "feature_selection": true,
+        "threshold_analysis": {
+            "default_threshold_0_50": {
+                "accuracy": 0.714622641509434,
+                "precision": 0.5529411764705883,
+                "recall": 0.36153846153846153,
+                "f1_score": 0.4372093023255814
+            },
+            "best_f1": {
+                "threshold": 0.2,
+                "accuracy": 0.6179245283018868,
+                "precision": 0.4327731092436975,
+                "recall": 0.7923076923076923,
+                "f1_score": 0.5597826086956522
+            },
+            "best_recall": {
+                "threshold": 0.1,
+                "accuracy": 0.5283018867924528,
+                "precision": 0.38562091503267976,
+                "recall": 0.9076923076923077,
+                "f1_score": 0.5412844036697247
+            },
+            "best_precision": {
+                "threshold": 0.9,
+                "accuracy": 0.7099056603773585,
+                "precision": 1.0,
+                "recall": 0.05384615384615385,
+                "f1_score": 0.10218978102189781
+            }
+        },
+        "difficult_class_pairs": true
+    }
+}

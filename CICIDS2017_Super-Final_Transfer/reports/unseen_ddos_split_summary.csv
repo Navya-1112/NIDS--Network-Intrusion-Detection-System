@@ -1,0 +1,3 @@
+Split,Scenarios,Rows,Columns,File
+Training,"Benign-Monday, Botnet-Friday, Bruteforce-Tuesday, DoS-Wednesday, Infiltration-Thursday, Portscan-Friday, WebAttacks-Thursday",2092546,64,/workspaces/CICIDS2017_Offline/data/unseen_ddos/train_unseen_ddos.parquet
+Unseen DDoS Testing,DDoS-Friday,221264,64,/workspaces/CICIDS2017_Offline/data/unseen_ddos/test_unseen_ddos.parquet

@@ -1,0 +1,114 @@
+{
+    "experiment": "XSS vs Web Attack - Brute Force feature analysis",
+    "dataset": "CIC-IDS2017 cleaned training dataset",
+    "target_classes": [
+        "Web Attack - Brute Force",
+        "Web Attack - XSS"
+    ],
+    "training_rows": 1698,
+    "predictor_features": 63,
+    "random_state": 42,
+    "method": "Mutual Information",
+    "top_features": [
+        {
+            "rank": 1,
+            "feature": "Flow_Duration",
+            "mutual_information": 0.09109936268679797
+        },
+        {
+            "rank": 2,
+            "feature": "Bwd_Packets_s",
+            "mutual_information": 0.08908327444116604
+        },
+        {
+            "rank": 3,
+            "feature": "Fwd_Packets_s",
+            "mutual_information": 0.08865889579677977
+        },
+        {
+            "rank": 4,
+            "feature": "Fwd_IAT_Mean",
+            "mutual_information": 0.08772484992504492
+        },
+        {
+            "rank": 5,
+            "feature": "Flow_Packets_s",
+            "mutual_information": 0.0872383397729728
+        },
+        {
+            "rank": 6,
+            "feature": "Fwd_IAT_Total",
+            "mutual_information": 0.08699121106125518
+        },
+        {
+            "rank": 7,
+            "feature": "Flow_IAT_Mean",
+            "mutual_information": 0.0853570564940922
+        },
+        {
+            "rank": 8,
+            "feature": "Flow_IAT_Max",
+            "mutual_information": 0.08042477839853612
+        },
+        {
+            "rank": 9,
+            "feature": "Init_Bwd_Win_Bytes",
+            "mutual_information": 0.07790935737268212
+        },
+        {
+            "rank": 10,
+            "feature": "Fwd_IAT_Max",
+            "mutual_information": 0.0693107706320868
+        },
+        {
+            "rank": 11,
+            "feature": "Fwd_IAT_Std",
+            "mutual_information": 0.0662825415381747
+        },
+        {
+            "rank": 12,
+            "feature": "Flow_IAT_Std",
+            "mutual_information": 0.06597875490202987
+        },
+        {
+            "rank": 13,
+            "feature": "Total_Fwd_Packets",
+            "mutual_information": 0.04503372633328495
+        },
+        {
+            "rank": 14,
+            "feature": "Fwd_Header_Length",
+            "mutual_information": 0.041205097731163765
+        },
+        {
+            "rank": 15,
+            "feature": "Bwd_IAT_Mean",
+            "mutual_information": 0.0398360663282582
+        },
+        {
+            "rank": 16,
+            "feature": "Packet_Length_Max",
+            "mutual_information": 0.03938215779632537
+        },
+        {
+            "rank": 17,
+            "feature": "Bwd_IAT_Std",
+            "mutual_information": 0.038784711592546595
+        },
+        {
+            "rank": 18,
+            "feature": "Packet_Length_Std",
+            "mutual_information": 0.03867979306803404
+        },
+        {
+            "rank": 19,
+            "feature": "Bwd_Header_Length",
+            "mutual_information": 0.03685033498118662
+        },
+        {
+            "rank": 20,
+            "feature": "Bwd_Packet_Length_Std",
+            "mutual_information": 0.036470661916023106
+        }
+    ]
+}

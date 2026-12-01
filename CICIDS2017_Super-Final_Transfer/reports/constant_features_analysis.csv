@@ -1,0 +1,79 @@
+file,feature,unique_values,constant_value
+Benign-Monday-no-metadata.parquet,Bwd PSH Flags,1,0
+Benign-Monday-no-metadata.parquet,Fwd URG Flags,1,0
+Benign-Monday-no-metadata.parquet,Bwd URG Flags,1,0
+Benign-Monday-no-metadata.parquet,CWE Flag Count,1,0
+Benign-Monday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+Benign-Monday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+Benign-Monday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+Benign-Monday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+Benign-Monday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+Benign-Monday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+Botnet-Friday-no-metadata.parquet,Bwd PSH Flags,1,0
+Botnet-Friday-no-metadata.parquet,Fwd URG Flags,1,0
+Botnet-Friday-no-metadata.parquet,Bwd URG Flags,1,0
+Botnet-Friday-no-metadata.parquet,CWE Flag Count,1,0
+Botnet-Friday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+Botnet-Friday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+Botnet-Friday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+Botnet-Friday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+Botnet-Friday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+Botnet-Friday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd PSH Flags,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Fwd URG Flags,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd URG Flags,1,0
+Bruteforce-Tuesday-no-metadata.parquet,CWE Flag Count,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+Bruteforce-Tuesday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+DDoS-Friday-no-metadata.parquet,Bwd PSH Flags,1,0
+DDoS-Friday-no-metadata.parquet,Fwd URG Flags,1,0
+DDoS-Friday-no-metadata.parquet,Bwd URG Flags,1,0
+DDoS-Friday-no-metadata.parquet,CWE Flag Count,1,0
+DDoS-Friday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+DDoS-Friday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+DDoS-Friday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+DDoS-Friday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+DDoS-Friday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+DDoS-Friday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+DoS-Wednesday-no-metadata.parquet,Bwd PSH Flags,1,0
+DoS-Wednesday-no-metadata.parquet,Fwd URG Flags,1,0
+DoS-Wednesday-no-metadata.parquet,Bwd URG Flags,1,0
+DoS-Wednesday-no-metadata.parquet,CWE Flag Count,1,0
+DoS-Wednesday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+DoS-Wednesday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+DoS-Wednesday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+DoS-Wednesday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+DoS-Wednesday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+DoS-Wednesday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+Infiltration-Thursday-no-metadata.parquet,Bwd PSH Flags,1,0
+Infiltration-Thursday-no-metadata.parquet,Bwd URG Flags,1,0
+Infiltration-Thursday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+Infiltration-Thursday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+Infiltration-Thursday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+Infiltration-Thursday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+Infiltration-Thursday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+Infiltration-Thursday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+Portscan-Friday-no-metadata.parquet,Bwd PSH Flags,1,0
+Portscan-Friday-no-metadata.parquet,Fwd URG Flags,1,0
+Portscan-Friday-no-metadata.parquet,Bwd URG Flags,1,0
+Portscan-Friday-no-metadata.parquet,CWE Flag Count,1,0
+Portscan-Friday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+Portscan-Friday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+Portscan-Friday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+Portscan-Friday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+Portscan-Friday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+Portscan-Friday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0
+WebAttacks-Thursday-no-metadata.parquet,Bwd PSH Flags,1,0
+WebAttacks-Thursday-no-metadata.parquet,Fwd URG Flags,1,0
+WebAttacks-Thursday-no-metadata.parquet,Bwd URG Flags,1,0
+WebAttacks-Thursday-no-metadata.parquet,CWE Flag Count,1,0
+WebAttacks-Thursday-no-metadata.parquet,Fwd Avg Bytes/Bulk,1,0
+WebAttacks-Thursday-no-metadata.parquet,Fwd Avg Packets/Bulk,1,0
+WebAttacks-Thursday-no-metadata.parquet,Fwd Avg Bulk Rate,1,0
+WebAttacks-Thursday-no-metadata.parquet,Bwd Avg Bytes/Bulk,1,0
+WebAttacks-Thursday-no-metadata.parquet,Bwd Avg Packets/Bulk,1,0
+WebAttacks-Thursday-no-metadata.parquet,Bwd Avg Bulk Rate,1,0

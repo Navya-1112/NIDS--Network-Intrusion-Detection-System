@@ -1,0 +1,197 @@
+{
+    "experiment": "Step 17 \u2014 Multiclass XGBoost Error Analysis",
+    "model": "XGBoost",
+    "purpose": "Analyze per-attack performance and classification errors using the existing multiclass XGBoost evaluation results.",
+    "training_not_performed": true,
+    "overall_metrics": {
+        "model": "xgboost",
+        "random_state": 42,
+        "training_rows": 1851049,
+        "testing_rows": 462761,
+        "predictor_features": 63,
+        "number_of_classes": 15,
+        "classes": [
+            "Benign",
+            "Bot",
+            "DDoS",
+            "DoS GoldenEye",
+            "DoS Hulk",
+            "DoS Slowhttptest",
+            "DoS slowloris",
+            "FTP-Patator",
+            "Heartbleed",
+            "Infiltration",
+            "PortScan",
+            "SSH-Patator",
+            "Web Attack - Brute Force",
+            "Web Attack - Sql Injection",
+            "Web Attack - XSS"
+        ],
+        "training_time_seconds": 1630.21811287,
+        "inference_time_seconds": 27.416053021000153,
+        "inference_throughput_samples_per_second": 16879.19846250422,
+        "accuracy": 0.9985564902833212,
+        "macro_precision": 0.8636977766772477,
+        "macro_recall": 0.9152542379412211,
+        "macro_f1": 0.8807822946319211,
+        "weighted_precision": 0.9988528359935323,
+        "weighted_recall": 0.9985564902833212,
+        "weighted_f1": 0.9986529080431469
+    },
+    "number_of_classes": 15,
+    "best_classes_by_f1": [
+        {
+            "class": "DDoS",
+            "precision": 0.9997266265718971,
+            "recall": 0.9998437683084014,
+            "f1": 0.9997851940088656,
+            "support": 25603
+        },
+        {
+            "class": "Benign",
+            "precision": 0.999941775247392,
+            "recall": 0.9988216373677504,
+            "f1": 0.9993813924362892,
+            "support": 395464
+        },
+        {
+            "class": "FTP-Patator",
+            "precision": 0.9974768713204374,
+            "recall": 1.0,
+            "f1": 0.9987368421052631,
+            "support": 1186
+        },
+        {
+            "class": "DoS Hulk",
+            "precision": 0.9974590708284008,
+            "recall": 0.9993057363533802,
+            "f1": 0.9983815496661946,
+            "support": 34569
+        },
+        {
+            "class": "SSH-Patator",
+            "precision": 1.0,
+            "recall": 0.9953416149068324,
+            "f1": 0.9976653696498056,
+            "support": 644
+        }
+    ],
+    "weakest_meaningful_classes_by_f1": [
+        {
+            "class": "Web Attack - XSS",
+            "precision": 0.4513274336283185,
+            "recall": 0.3923076923076923,
+            "f1": 0.419753086419753,
+            "support": 130
+        },
+        {
+            "class": "Bot",
+            "precision": 0.5062836624775583,
+            "recall": 0.9825783972125436,
+            "f1": 0.6682464454976303,
+            "support": 287
+        },
+        {
+            "class": "Web Attack - Brute Force",
+            "precision": 0.7333333333333333,
+            "recall": 0.7857142857142857,
+            "f1": 0.7586206896551724,
+            "support": 294
+        },
+        {
+            "class": "PortScan",
+            "precision": 0.9097387173396676,
+            "recall": 0.979539641943734,
+            "f1": 0.9433497536945812,
+            "support": 391
+        },
+        {
+            "class": "DoS Slowhttptest",
+            "precision": 0.9472727272727272,
+            "recall": 0.9961759082217974,
+            "f1": 0.9711090400745572,
+            "support": 1046
+        }
+    ],
+    "top_classification_confusions": [
+        {
+            "actual_class": "Benign",
+            "predicted_as": "Bot",
+            "error_count": 275,
+            "total_actual_samples": 395464,
+            "error_rate_percent": 0.11783626322497116
+        },
+        {
+            "actual_class": "Web Attack - XSS",
+            "predicted_as": "Web Attack - Brute Force",
+            "error_count": 79,
+            "total_actual_samples": 130,
+            "error_rate_percent": 60.76923076923077
+        },
+        {
+            "actual_class": "Web Attack - Brute Force",
+            "predicted_as": "Web Attack - XSS",
+            "error_count": 61,
+            "total_actual_samples": 294,
+            "error_rate_percent": 21.428571428571427
+        },
+        {
+            "actual_class": "DoS Hulk",
+            "predicted_as": "DoS GoldenEye",
+            "error_count": 15,
+            "total_actual_samples": 34569,
+            "error_rate_percent": 0.06942636466198039
+        },
+        {
+            "actual_class": "PortScan",
+            "predicted_as": "DoS Hulk",
+            "error_count": 6,
+            "total_actual_samples": 391,
+            "error_rate_percent": 2.0460358056265986
+        },
+        {
+            "actual_class": "Bot",
+            "predicted_as": "Benign",
+            "error_count": 5,
+            "total_actual_samples": 287,
+            "error_rate_percent": 1.7421602787456445
+        },
+        {
+            "actual_class": "DDoS",
+            "predicted_as": "Benign",
+            "error_count": 4,
+            "total_actual_samples": 25603,
+            "error_rate_percent": 0.015623169159864078
+        },
+        {
+            "actual_class": "DoS slowloris",
+            "predicted_as": "Benign",
+            "error_count": 3,
+            "total_actual_samples": 1077,
+            "error_rate_percent": 0.6499535747446611
+        },
+        {
+            "actual_class": "DoS GoldenEye",
+            "predicted_as": "DoS Hulk",
+            "error_count": 2,
+            "total_actual_samples": 2057,
+            "error_rate_percent": 0.14584346135148274
+        },
+        {
+            "actual_class": "SSH-Patator",
+            "predicted_as": "Benign",
+            "error_count": 2,
+            "total_actual_samples": 644,
+            "error_rate_percent": 0.4658385093167702
+        }
+    ],
+    "input_files": {
+        "classification_report": "/workspaces/CICIDS2017_Offline/reports/multiclass/xgboost_multiclass_classification_report.csv",
+        "confusion_matrix": "/workspaces/CICIDS2017_Offline/reports/multiclass/xgboost_multiclass_confusion_matrix.csv",
+        "metrics": "/workspaces/CICIDS2017_Offline/reports/multiclass/xgboost_multiclass_metrics.json"
+    },
+    "output_files": {
+        "per_attack_analysis": "/workspaces/CICIDS2017_Offline/reports/multiclass/xgboost_per_attack_analysis.csv",
+        "confusion_analysis": "/workspaces/CICIDS2017_Offline/reports/multiclass/xgboost_confusion_analysis.csv"
+    }
+}

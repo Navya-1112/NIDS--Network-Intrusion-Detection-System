@@ -1,0 +1,14 @@
+actual_class,most_common_wrong_prediction,error_count,total_actual_samples,correct_predictions,total_errors,error_rate_percent
+Benign,Bot,275,395464,394998,466,0.11783626322497116
+Web Attack - XSS,Web Attack - Brute Force,79,130,51,79,60.76923076923077
+Web Attack - Brute Force,Web Attack - XSS,61,294,231,63,21.428571428571427
+DoS Hulk,DoS GoldenEye,15,34569,34545,24,0.06942636466198039
+PortScan,DoS Hulk,6,391,383,8,2.0460358056265986
+Bot,Benign,5,287,282,5,1.7421602787456445
+DDoS,Benign,4,25603,25599,4,0.015623169159864078
+DoS slowloris,Benign,3,1077,1070,7,0.6499535747446611
+DoS GoldenEye,DoS Hulk,2,2057,2054,3,0.14584346135148274
+SSH-Patator,Benign,2,644,641,3,0.4658385093167702
+DoS Slowhttptest,DoS slowloris,2,1046,1042,4,0.3824091778202677
+Infiltration,Benign,1,7,6,1,14.285714285714285
+Web Attack - Sql Injection,Web Attack - Brute Force,1,4,3,1,25.0

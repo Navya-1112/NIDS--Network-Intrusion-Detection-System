@@ -1,0 +1,49 @@
+{
+    "experiment": "XGBoost threshold analysis for XSS vs Web Attack - Brute Force",
+    "target_classes": [
+        "Web Attack - Brute Force",
+        "Web Attack - XSS"
+    ],
+    "positive_class": "Web Attack - XSS",
+    "number_of_test_samples": 424,
+    "roc_auc": 0.716902145473574,
+    "pr_auc": 0.5239490554741385,
+    "thresholds_tested": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+    ],
+    "default_threshold_0_50": {
+        "accuracy": 0.714622641509434,
+        "precision": 0.5529411764705883,
+        "recall": 0.36153846153846153,
+        "f1_score": 0.4372093023255814
+    },
+    "best_f1": {
+        "threshold": 0.2,
+        "accuracy": 0.6179245283018868,
+        "precision": 0.4327731092436975,
+        "recall": 0.7923076923076923,
+        "f1_score": 0.5597826086956522
+    },
+    "best_recall": {
+        "threshold": 0.1,
+        "accuracy": 0.5283018867924528,
+        "precision": 0.38562091503267976,
+        "recall": 0.9076923076923077,
+        "f1_score": 0.5412844036697247
+    },
+    "best_precision": {
+        "threshold": 0.9,
+        "accuracy": 0.7099056603773585,
+        "precision": 1.0,
+        "recall": 0.05384615384615385,
+        "f1_score": 0.10218978102189781
+    }
+}

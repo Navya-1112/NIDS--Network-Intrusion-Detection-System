@@ -1,0 +1,10 @@
+file,transformation,details,rows_before,rows_after,columns_before,columns_after
+Benign-Monday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,458831,458831,78,78
+Botnet-Friday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,176038,176038,78,78
+Bruteforce-Tuesday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,389714,389714,78,78
+DDoS-Friday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,221264,221264,78,78
+DoS-Wednesday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,584991,584991,78,78
+Infiltration-Thursday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,207630,207630,78,78
+Portscan-Friday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,119522,119522,78,78
+WebAttacks-Thursday-no-metadata.parquet,column_name_standardization,Standardized column names for reproducible Python processing.,155820,155820,78,78
+WebAttacks-Thursday-no-metadata.parquet,label_normalization,"Web Attack � Brute Force -> Web Attack - Brute Force (1,470 rows); Web Attack � Sql Injection -> Web Attack - Sql Injection (21 rows); Web Attack � XSS -> Web Attack - XSS (652 rows)",155820,155820,78,78
